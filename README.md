@@ -2,15 +2,12 @@
 # Hi! I'm Anita Rose 👩🏽‍💻
 
 
-**One thing has always intrigued me: power.**
+One thing has always intrigued me: **power dynamics.**
 
 And access is what gives power to people, systems, and now AI agents. It all starts with identity.
 
-My IAM work focuses on understanding where that power is needed, how it could be abused, and where controls should draw the line.
+My IAM work focuses on developing the **judegment** to see  where that power is needed, how it could be abused or exploited,<BR>and where controls should draw the line.
 
-But what happens when permissions outlive their purpose?
-
-**Every permission grants power. The risk grows when that power goes unquestioned.**
 
 
 <BR>
