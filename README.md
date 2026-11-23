@@ -76,7 +76,7 @@ Assessed an AI support agent's permissions, credentials and ownership, identifyi
 ## IAM Case Studies
 
 
-*Independent practice · Ongoing work · Fictional environments*
+*Independent practice · Ongoing work · Simulated Enterprise Environments*
 
 This is my dedicated IAM workspace. I approach each case with the curiosity of an investigator and the responsibility of an analyst.
 
