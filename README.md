@@ -1,84 +1,55 @@
+### Hi! I'm Anita Rose 👩🏽‍💻
 
-# Hi! I'm Anita Rose 👩🏽‍💻
+I'm building the next chapter of my career in Identity & Access Management, with the **IAM Analyst** role in mind.
 
+Why IAM? Because one thing has always intrigued me: **power dynamics**.
 
-One thing has always intrigued me: **power dynamics.**
+Access is what gives power to people, systems, and now AI agents. It all starts with identity.
 
-And access is what gives power to people, systems, and now AI agents. It all starts with identity.
+What draws me to IAM is the **judgement** behind access decisions: where that power is needed, how it can be abused or exploited, and where controls should draw the line.
 
-My IAM work focuses on developing the **judegment** to see  where that power is needed, how it could be abused or exploited,<BR>and where controls should draw the line.
+I put that thinking into practice by designing access controls, configuring identity environments and building automation with PowerShell and Microsoft Graph.
 
+💻 **Currently studying for:** CompTIA Security+ (SY0-701)
 
+### ⚙️ Technical Stack
 
-<BR>
-
-## What I Do
-
-
-Through my portfolio, I build practical solutions to IAM problems:
-
-- 🔐 **Identity Governance** · Entitlement reviews, excessive permissions, access lifecycle controls
-- 🛡️ **Access Control** · RBAC, least privilege, permission validation
-- 🔑 **Credential Governance** · Credential risk and identity access
-- ☁️ **Microsoft Entra ID** · Identity administration, role assignments, access governance
-- ⚙️ **PowerShell & Microsoft Graph**: IAM automation, directory queries and access management.
-- 🤖 **AI Security** · Access governance for AI agents and non-human identities
-<br><br>
-
-## My Unfair Advantage
-
-My background in International Business, marketing and customer service taught me something tech alone can't: how to understand people, see the bigger picture and recognise the business impact of security decisions.
-
-I bring that perspective into identity security, translating technical findings into decisions that work for the whole business, not just IT.
-
-
-
-→ **Open to IAM Analyst and Identity Security opportunities.**   
-
-The best way to reach me is [LinkedIn](https://www.linkedin.com/in/itsanitarose/) or [itsanitarose@outlook.com](mailto:itsanitarose@outlook.com).
-
-<br>
-
-## Selected Projects
-
-*Real access problems, investigated, fixed and documented*
-
-
-
-### Selected Projects
-
-*IAM investigations, risk assessments and proposed security controls.*
-
-### [RBAC Role Redesign ↗](https://github.com/itsanitarose/RBAC-Role-Redesign)
-
-Reviewed billing permissions, identified access conflicts and proposed six RBAC roles with a phased rollout plan.
-
-**Technical Approach:** Role design, least privilege, segregation of duties and access risk assessment.
-
-### [SAML SSO Troubleshooting ↗](https://github.com/itsanitarose/SAML-SSO-Troubleshooting)
-
-Investigated SSO configuration issues affecting authentication, identity mapping and administrative access.
-
-**Technical Approach:** SAML validation, NameID mapping, role assignment analysis and security verification.
-
-### [AI Agent Security Review ↗](https://github.com/itsanitarose/IAM-AI-Agent-Security-Review)
-
-Assessed an AI support agent's permissions, credentials and ownership, identifying excessive access and suspicious activity.
-
-**Technical Approach:** Non-human identity security, permission review, credential risk and remediation recommendations.
-
+- **Systems & Platforms:** `Active Directory` · `Microsoft Entra ID` · `Microsoft Foundry`
+- **IAM Automation:** `PowerShell` · `Microsoft Graph`
+- **Identity & Governance:** `RBAC` · `JML` · `SoD` · `Access Reviews` · `Least Privilege`
+- **Access Management:** `MFA` · `Conditional Access` · `SSO` · `SAML` · `OAuth 2.0` · `OIDC` · `Sign-in Log Analysis`
+- **AI Security:** `Agent Authorisation` · `Permission Governance` · `Prompt Injection Controls`
 
 ---
 
-## IAM Case Studies
+### 📁 Selected Projects
 
+- **[Entra ID Access Review Automation ↗](https://github.com/itsanitarose/Entra-ID-Access-Review-Automation)**: Automated identity inventory and access risk reporting using PowerShell and Microsoft Graph.
+
+- **[RBAC Role Redesign ↗](https://github.com/itsanitarose/RBAC-Role-Redesign)**: Redesigned 43 permission grants across 12 users into six least-privilege roles.
+
+- **[SAML SSO Troubleshooting ↗](https://github.com/itsanitarose/SAML-SSO-Troubleshooting)**: Analysed authentication flows and investigated SAML sign-in failures.
+
+- **[Entra ID Conditional Access ↗](https://github.com/itsanitarose/Entra-ID-Conditional-Access)**: Designed and configured access controls to protect financial resources while preserving business continuity.
+
+- **[JML Lifecycle Automation ↗](https://github.com/itsanitarose/PowerShell-Automation)**: Automated identity lifecycle tasks in Active Directory using PowerShell.
+
+- **Secure Autonomous AI Agent**: Agent identity, authorisation and permission boundaries. *In progress.*
+
+---
+
+### IAM Case Studies
 
 *Independent practice · Ongoing work · Simulated Enterprise Environments*
 
 This is my dedicated IAM workspace. I approach each case with the curiosity of an investigator and the responsibility of an analyst.
 
-Through consistent, hands on work, I challenge assumptions, assess risks, make decisions and refine my approach. Each case builds on the last, strengthening the judgement and discipline I bring to identity security.
+Through consistent, hands-on work, I challenge assumptions, assess risks, make decisions and refine my approach. Each case builds on the last, strengthening the judgement and discipline I bring to identity security.
 
+[Explore my repositories →](https://github.com/itsanitarose?tab=repositories)
 
-[Explore the case studies →](https://github.com/itsanitarose/IAM-Case-Studies)
+---
 
+**📝 IAM through my lens:** [IAM Studio](https://theiamstudio.substack.com)
+
+**📬 Let's connect:** [LinkedIn](https://www.linkedin.com/in/itsanitarose/)
