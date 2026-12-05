@@ -24,18 +24,12 @@ I put that thinking into practice by designing access controls, configuring iden
 
 ### 📁 Selected Projects
 
-- **[Entra ID Access Review Automation ↗](https://github.com/itsanitarose/Entra-ID-Access-Review-Automation)**: Automated identity inventory and access risk reporting using PowerShell and Microsoft Graph.
-
-- **[RBAC Role Redesign ↗](https://github.com/itsanitarose/RBAC-Role-Redesign)**: Redesigned 43 permission grants across 12 users into six least-privilege roles.
-
-- **[SAML SSO Troubleshooting ↗](https://github.com/itsanitarose/SAML-SSO-Troubleshooting)**: Analysed authentication flows and investigated SAML sign-in failures.
-
-- **[Entra ID Conditional Access ↗](https://github.com/itsanitarose/Entra-ID-Conditional-Access)**: Designed and configured access controls to protect financial resources while preserving business continuity.
-
-- **[JML Lifecycle Automation ↗](https://github.com/itsanitarose/PowerShell-Automation)**: Automated identity lifecycle tasks in Active Directory using PowerShell.
-
-- **Secure Autonomous AI Agent**: Agent identity, authorisation and permission boundaries. *In progress.*
-
+- **[Entra ID Access Review Automation ↗](https://github.com/itsanitarose/Entra-ID-Access-Review-Automation)**: Access risk reporting with PowerShell and Microsoft Graph.
+- **[RBAC Role Redesign ↗](https://github.com/itsanitarose/RBAC-Role-Redesign)**: Redesigned 43 permission grants into six least-privilege roles.
+- **[SAML SSO Troubleshooting ↗](https://github.com/itsanitarose/SAML-SSO-Troubleshooting)**: Investigated SAML authentication failures.
+- **[Entra ID Conditional Access ↗](https://github.com/itsanitarose/Entra-ID-Conditional-Access)**: Designed and configured policies to protect financial resources.
+- **[JML Lifecycle Automation ↗](https://github.com/itsanitarose/PowerShell-Automation)**: Automated identity lifecycle tasks with PowerShell.
+- **Secure Autonomous AI Agent**: Agent authorisation and permission boundaries. *In progress.*
 ---
 
 ### IAM Case Studies
