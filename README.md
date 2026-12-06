@@ -12,17 +12,9 @@ I put that thinking into practice by designing access controls, configuring iden
 
 <BR>
 
-💻 **Currently studying for:** 
+**Currently studying:** `CompTIA Security+ (SY0-701)` · `Microsoft SC-300`
 
-- CompTIA Security+ (SY0-701) 
-- Microsoft Identity and Access Administrator (SC-300)
-
-  <BR>
-  
-
-📍 **Find me**
-
-[LinkedIn](https://www.linkedin.com/in/itsanitarose/) | [Substack](https://theiamstudio.substack.com)
+**Find me:** [LinkedIn](https://www.linkedin.com/in/itsanitarose/) · [Substack](https://theiamstudio.substack.com)
 
 <BR>
 
