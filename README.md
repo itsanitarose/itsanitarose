@@ -12,9 +12,9 @@ I put that thinking into practice by designing access controls, configuring iden
 
 <BR>
 
-**Currently studying:** `CompTIA Security+ (SY0-701)` · `Microsoft SC-300`
+💻**Currently studying:** `CompTIA Security+ (SY0-701)` · `Microsoft SC-300`
 
-**Find me:** [LinkedIn](https://www.linkedin.com/in/itsanitarose/) · [Substack](https://theiamstudio.substack.com)
+📍**Find me:** [LinkedIn](https://www.linkedin.com/in/itsanitarose/) · [Substack](https://theiamstudio.substack.com)
 
 <BR>
 
@@ -48,8 +48,3 @@ Through consistent, hands-on work, I challenge assumptions, assess risks, make d
 
 [Explore my repositories →](https://github.com/itsanitarose?tab=repositories)
 
----
-
-**📝 IAM through my lens:** [IAM Studio](https://theiamstudio.substack.com)
-
-**📬 Let's connect:** [LinkedIn](https://www.linkedin.com/in/itsanitarose/)
