@@ -1,28 +1,20 @@
 ### Hi! I'm Anita Rose 👩🏽‍💻
 
-I'm building the next chapter of my career in Identity & Access Management, with the **IAM Analyst** role in mind.
+My background is in customer operations at BT, where account verification, investigations and security procedures were part of my daily work.
 
-Why IAM? Because one thing has always intrigued me: **power dynamics**.
-
-Access is what gives power to people, systems, and now AI agents. It all starts with identity.
-
-What draws me to IAM is the **judgement** behind access decisions: where that power is needed, how it can be abused or exploited, and where controls should draw the line.
-
-I put that thinking into practice by designing access controls, configuring identity environments and building automation with PowerShell and Microsoft Graph.
+I'm now pursuing an **IAM Analyst** role, combining that experience with hands-on work in identity governance, access management and automation.
 
 <BR>
 
-💻**Currently studying:** `CompTIA Security+ (SY0-701)` · `Microsoft SC-300`
+💻 **Currently studying:** `CompTIA Security+ (SY0-701)` · `Microsoft SC-300`
 
-📍**Find me:** [LinkedIn](https://www.linkedin.com/in/itsanitarose/) · [Substack](https://theiamstudio.substack.com)
-
-<BR>
+📍 **Find me:** [LinkedIn](https://www.linkedin.com/in/itsanitarose/) · [Substack](https://theiamstudio.substack.com)
 
 ### ⚙️ Technical Stack
 
 - **Systems & Platforms:** `Active Directory` · `Microsoft Entra ID` · `Microsoft Foundry`
 - **IAM Automation:** `PowerShell` · `Microsoft Graph`
-- **Identity & Governance:** `RBAC` · `JML` · `SoD` · `Access Reviews` · `Least Privilege`
+- **Identity & Governance:** `RBAC` · `JML` · `SoD` · `Access Reviews` · `Least Privilege` · `PAM`
 - **Access Management:** `MFA` · `Conditional Access` · `SSO` · `SAML` · `OAuth 2.0` · `OIDC` · `Sign-in Log Analysis`
 - **AI Security:** `Agent Authorisation` · `Permission Governance` · `Prompt Injection Controls`
 
