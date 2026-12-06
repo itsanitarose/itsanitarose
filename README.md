@@ -10,7 +10,21 @@ What draws me to IAM is the **judgement** behind access decisions: where that po
 
 I put that thinking into practice by designing access controls, configuring identity environments and building automation with PowerShell and Microsoft Graph.
 
-💻 **Currently studying for:** CompTIA Security+ (SY0-701) · Microsoft Identity and Access Administrator (SC-300)
+<BR>
+
+💻 **Currently studying for:** 
+
+- CompTIA Security+ (SY0-701) 
+- Microsoft Identity and Access Administrator (SC-300)
+
+  <BR>
+  
+
+📍 **Find me**
+
+[LinkedIn](https://www.linkedin.com/in/itsanitarose/) | [Substack](https://theiamstudio.substack.com)
+
+<BR>
 
 ### ⚙️ Technical Stack
 
