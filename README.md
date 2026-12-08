@@ -8,7 +8,7 @@ IAM Analyst with a background in customer service at BT, building practical expe
 
 ### ⚙️ Technical Stack
 
-- **Systems & Platforms:** `Active Directory` · `Microsoft Entra ID` · `Microsoft Foundry`
+- **Systems & Platforms:** `Active Directory (AD DS)` · `Microsoft Entra ID` · `Microsoft Foundry`
 - **IAM Automation:** `PowerShell` · `Microsoft Graph`
 - **Identity Governance:** `RBAC` · `JML` · `SoD` · `Access Reviews` · `Least Privilege` · `PAM`
 - **Access Management:** `MFA` · `Conditional Access` · `SSO` · `SAML` · `OAuth 2.0` · `OIDC` · `Sign-in Log Analysis`
