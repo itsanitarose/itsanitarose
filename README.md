@@ -1,20 +1,16 @@
 ### Hi! I'm Anita Rose 👩🏽‍💻
 
-My background is in customer operations at BT, where account verification, investigations and security procedures were part of my daily work.
+IAM Analyst with a background in customer service at BT, building practical expertise in identity security and access governance through hands-on labs and documented projects.
 
-I'm now pursuing an **IAM Analyst** role, combining that experience with hands-on work in identity governance, access management and automation.
+📚 **Currently studying for:** `CompTIA Security+ (SY0-701)` · `Microsoft SC-300`
 
-<BR>
-
-💻 **Currently studying:** `CompTIA Security+ (SY0-701)` · `Microsoft SC-300`
-
-📍 **Find me:** [LinkedIn](https://www.linkedin.com/in/itsanitarose/) · [Substack](https://theiamstudio.substack.com)
+🔍 **Currently focused on:** [IAM JML Automation Audit](https://github.com/itsanitarose/IAM-JML-Automation-Audit).
 
 ### ⚙️ Technical Stack
 
 - **Systems & Platforms:** `Active Directory` · `Microsoft Entra ID` · `Microsoft Foundry`
 - **IAM Automation:** `PowerShell` · `Microsoft Graph`
-- **Identity & Governance:** `RBAC` · `JML` · `SoD` · `Access Reviews` · `Least Privilege` · `PAM`
+- **Identity Governance:** `RBAC` · `JML` · `SoD` · `Access Reviews` · `Least Privilege` · `PAM`
 - **Access Management:** `MFA` · `Conditional Access` · `SSO` · `SAML` · `OAuth 2.0` · `OIDC` · `Sign-in Log Analysis`
 - **AI Security:** `Agent Authorisation` · `Permission Governance` · `Prompt Injection Controls`
 
@@ -22,21 +18,22 @@ I'm now pursuing an **IAM Analyst** role, combining that experience with hands-o
 
 ### 📁 Selected Projects
 
-- **[Entra ID Access Review Automation ↗](https://github.com/itsanitarose/Entra-ID-Access-Review-Automation)**: Access risk reporting with PowerShell and Microsoft Graph.
-- **[RBAC Role Redesign ↗](https://github.com/itsanitarose/RBAC-Role-Redesign)**: Redesigned 43 permission grants into six least-privilege roles.
-- **[SAML SSO Troubleshooting ↗](https://github.com/itsanitarose/SAML-SSO-Troubleshooting)**: Investigated SAML authentication failures.
-- **[Entra ID Conditional Access ↗](https://github.com/itsanitarose/Entra-ID-Conditional-Access)**: Designed and configured policies to protect financial resources.
-- **[JML Lifecycle Automation ↗](https://github.com/itsanitarose/PowerShell-Automation)**: Automated identity lifecycle tasks with PowerShell.
-- **Secure Autonomous AI Agent**: Agent authorisation and permission boundaries. *In progress.*
+- **Active Directory Lab:** On-premises identity infrastructure and access controls.
+- **PowerShell JML Automation:** Automated identity lifecycle management.
+- **RBAC Role Redesign:** Least privilege and separation of duties.
+
+**[Full IAM Lab Portfolio →](https://github.com/itsanitarose/IAM-Lab-Portfolio)**
+
+### 📂 Weekly IAM Case Studies
+
+Every week, I work through a realistic IAM scenario, assessing risks, making access decisions and documenting my reasoning.
+
+**[Explore the IAM Case Studies →](https://github.com/itsanitarose/IAM-Case-Studies)**
+
 ---
 
-### IAM Case Studies
+📝 **I write on Substack:** [IAM Studio](https://theiamstudio.substack.com/)
 
-*Independent practice · Ongoing work · Simulated Enterprise Environments*
+📬 **Let's connect:** [LinkedIn](https://www.linkedin.com/in/itsanitarose/)
 
-This is my dedicated IAM workspace. I approach each case with the curiosity of an investigator and the responsibility of an analyst.
-
-Through consistent, hands-on work, I challenge assumptions, assess risks, make decisions and refine my approach. Each case builds on the last, strengthening the judgement and discipline I bring to identity security.
-
-[Explore the case studies →](https://github.com/itsanitarose/IAM-Case-Studies)
 
