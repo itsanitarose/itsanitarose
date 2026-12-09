@@ -1,10 +1,12 @@
 ### Hi! I'm Anita Rose 👩🏽‍💻
 
-IAM Analyst with a background in customer service at BT, building practical expertise in identity security and access governance through hands-on labs and documented projects.
+I'm moving into Identity & Access Management, with a background in customer service at BT and hands-on experience in identity security, access controls and lifecycle automation through labs and documented projects.
 
-📚 **Currently studying for:** `CompTIA Security+ (SY0-701)` · `Microsoft SC-300`
+📚 **Currently studying:** `CompTIA Security+ (SY0-701)`
 
-🔍 **Currently focused on:** [IAM JML Automation Audit](https://github.com/itsanitarose/IAM-JML-Automation-Audit).
+🎯 **Next certification:** `Microsoft SC-300`
+
+🔍 **Currently focused on:** Access Governance & Automation.
 
 ### ⚙️ Technical Stack
 
