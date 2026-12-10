@@ -1,6 +1,6 @@
 ### Hi! I'm Anita Rose 👩🏽‍💻
 
-I'm moving into Identity & Access Management, with a background in customer service at BT and hands-on experience in identity security, access controls and lifecycle automation through labs and documented projects.
+IAM Analyst candidate with a background in customer service at BT and hands-on experience in identity security, access management and lifecycle automation through labs and documented projects.
 
 📚 **Currently studying:** `CompTIA Security+ (SY0-701)`
 
