@@ -18,19 +18,21 @@ I'm moving into Identity & Access Management, with a background in customer serv
 
 ---
 
-### 📁 Selected Projects
+### 📂 IAM Lab Portfolio
 
-- **Active Directory Lab:** On-premises identity infrastructure and access controls.
-- **PowerShell JML Automation:** Automated identity lifecycle management.
-- **RBAC Role Redesign:** Least privilege and separation of duties.
+A hands-on Identity & Access Management portfolio covering Active Directory infrastructure, PowerShell identity lifecycle automation, Entra ID Conditional Access design and identity access reviews.
 
-**[Full IAM Lab Portfolio →](https://github.com/itsanitarose/IAM-Lab-Portfolio)**
+[Explore the IAM Lab Portfolio →](https://github.com/itsanitarose/IAM-Lab-Portfolio)
+
+---
 
 ### 📂 Weekly IAM Case Studies
 
-Every week, I work through a realistic IAM scenario, assessing risks, making access decisions and documenting my reasoning.
+A weekly IAM scenario series built around **Northwind Health**, a fictional 120-person healthcare SaaS company handling ePHI.
 
-**[Explore the IAM Case Studies →](https://github.com/itsanitarose/IAM-Case-Studies)**
+Working through realistic tickets, assessing security risks, making access decisions and documenting my reasoning.
+
+[Explore the IAM Case Studies →](https://github.com/itsanitarose/IAM-Case-Studies)
 
 ---
 
